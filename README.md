@@ -9,8 +9,16 @@ This application talks to the [FastAPI backend](https://github.com/iProgrammerDm
 ## 🚀 Live Demo
 | Environment | URL |
 | ----------- | --- |
-| Production  | `https://ailean-agents.vercel.app` (placeholder) |
+| Production  | `https://ailean-agents.vercel.app` |
 | API         | `https://ailean-agents-api.onrender.com` |
+
+---
+
+## 🛠️ Prerequisites
+| Tool | Version | Install hint |
+|------|---------|--------------|
+| **Node.js** | 20.19.4 (LTS) | `nvm install 20.19.4 && nvm use 20.19.4`<br>or download from nodejs.org |
+| **npm** | ≥ 8 (ships with Node 20) | — |
 
 ---
 
