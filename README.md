@@ -2,7 +2,7 @@
 # Ailean Agents – **Frontend** (React + TypeScript)
 
 Welcome to the client‑side of the *Ailean Agents* coding‑challenge.  
-This single‑page application (SPA) talks to the [FastAPI backend](https://github.com/iProgrammerDmytro/ailean-agents-api) and lets users **browse, filter and create AI agents** with zero friction.
+This application talks to the [FastAPI backend](https://github.com/iProgrammerDmytro/ailean-agents-api) and lets users **browse, filter and create AI agents** with zero friction.
 
 ---
 
